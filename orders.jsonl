@@ -1,0 +1,5 @@
+{"seq":1,"order":{"id":"A"},"status":"new"}
+{"seq":2,"order":{"id":"B"},"status":"paid"}
+{"seq":3,"order":{"id":"A"},"status":"paid"}
+{"seq":4,"status":"unknown"}
+{"seq":5,"status":"review"}
