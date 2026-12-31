@@ -12,7 +12,7 @@ For a second round, [generate a fresh worksheet](https://maze.sevru.com/en/mazes
 
 ## Find three damaged lines
 
-Download the raw [broken.jsonl](broken.jsonl) file. Keep its blank line intact. Open it in the [JSONL validator](https://jsonl.sevru.com/jsonl-validator/) or run the local check below. The sample was derived from the first ten positions in [route.jsonl](route.jsonl). Coordinates are zero-based. X grows to the right and Y grows downwards.
+[Load the ten lines directly in the validator](https://jsonl.sevru.com/jsonl-validator/?utm_source=github#route) and click Validate. To reproduce locally, download the raw [broken.jsonl](broken.jsonl) file. Keep its blank line intact. Open it in the [JSONL validator](https://jsonl.sevru.com/jsonl-validator/) or run the local check below. The sample was derived from the first ten positions in [route.jsonl](route.jsonl). Coordinates are zero-based. X grows to the right and Y grows downwards.
 
 | Line | Fault | Repair |
 | --- | --- | --- |
@@ -20,7 +20,7 @@ Download the raw [broken.jsonl](broken.jsonl) file. Keep its blank line intact. 
 | 6 | Trailing comma | Remove the comma before the closing brace |
 | 9 | Unquoted key | Put double quotes around x |
 
-用[逐行校验工具](https://jsonl.sevru.com/zh/jsonl-validator/)打开故障样本，先记录第 3、6、9 行的错误，再逐条修复。第 3 行如果直接删除，语法校验也能通过，但第 1 步之后会跳到第 3 步。对照完整路径补回缺失的记录，再检查步号和坐标。更多示例见[空行与尾逗号排查](https://jsonl.sevru.com/zh/jsonl-errors/)。
+[直接载入故障样本](https://jsonl.sevru.com/zh/jsonl-validator/?utm_source=github#route)并点击校验，先记录第 3、6、9 行的错误，再逐条修复。第 3 行如果直接删除，语法校验也能通过，但第 1 步之后会跳到第 3 步。对照完整路径补回缺失的记录，再检查步号和坐标。更多示例见[空行与尾逗号排查](https://jsonl.sevru.com/zh/jsonl-errors/)。
 
 ### Local check / 本地验证
 
